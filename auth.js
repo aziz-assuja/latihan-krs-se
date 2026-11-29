@@ -3,7 +3,7 @@ $("loginForm").addEventListener("submit", event => {
   event.preventDefault();
   const username = $("username").value.trim();
   const password = $("password").value;
-  if (username === KRS_USER.username) {
+  if (username === KRS_USER.username && password === KRS_USER.password) {
     localStorage.setItem(KRS_KEY.session, JSON.stringify({ username }));
     $("loginError").textContent = ""; showApp();
   } else {
