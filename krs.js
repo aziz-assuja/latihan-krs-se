@@ -21,3 +21,4 @@ $("save").addEventListener("click", () => {
   localStorage.setItem(KRS_KEY.saved, JSON.stringify({courseIds:selectedCourses,savedAt:new Date().toISOString()}));
   $("status").textContent = "Tersimpan"; $("message").textContent = "Rencana studi tersimpan secara lokal.";
 });
+sudah
